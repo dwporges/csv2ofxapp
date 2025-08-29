@@ -1,0 +1,5 @@
+Date,Details,Transaction Type,In,Out,Balance
+11/08/2025,Sample Transaction 1,Inward Payment,18000,,76001
+08/08/2025,Sample Transaction 2,Outward Payment,,15000,61000
+07/08/2025,Sample Transaction 3,Inward Payment,20000,,76000
+06/08/2025,F&F Sample Transaction 4,Outward Payment,,5000,56000
